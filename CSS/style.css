@@ -1,0 +1,57 @@
+:root {
+    --site-color: #bdb9b9;
+    --site-color2: linear-gradient(#ffa6007a, #8080807a);
+    --site-color3: #a5652a;
+    --site-color4: #8080807a;
+    --site-color5: #000000; 
+    --site-color6: #ffffff;
+    --site-color7: #ffa6007a;
+    --site-color8: #ff0000;
+    --site-color9: #30db30;
+}
+.form-container {
+    max-width: 400px;
+    margin: 100px auto;
+    padding: 25px;
+    height: 100vh;
+    border-radius: 8px;
+    box-shadow: 0 0 10px var(--site-color5);
+}
+body {
+    background-image: url(../IMAGES/courier-delivery-service-1.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.form-container h2 {
+    text-align: center;
+}
+.success {
+    color: var(--site-color9);
+    text-align: center;
+}
+
+
+input[type="text"], input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    box-sizing: border-box;
+    border-radius: 4px;
+    border: 1px solid var(--site-color);
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: var(--site-color4);
+    border: none;
+    color: var(--site-color3);
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.error {
+    color: var(--site-color8);
+    text-align: center;
+}

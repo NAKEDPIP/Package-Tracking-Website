@@ -1,0 +1,29 @@
+:root {
+    --site-color: #bdb9b9;
+    --site-color2: linear-gradient(#ffa6007a, #8080807a);
+    --site-color3: #a5652a;
+    --site-color4: #8080807a;
+    --site-color5: #000000; 
+    --site-color6: #ffffff;
+    --site-color7: #ffa6007a;
+    --site-color8: #ff0000;
+    --site-color9: #30db30;
+}
+body {
+    background-color: var(--site-color3);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.card-header {
+    font-size: 1.25rem;
+}
+
+.border-start {
+    border-left: 5px solid var(--site-color9);
+    padding-left: 15px;
+}

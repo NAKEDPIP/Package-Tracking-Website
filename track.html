@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPEEDAF-TO THE WORLD</title>
+    <link rel="stylesheet" href="CSS/reset.css">
+    <link rel="stylesheet" href="CSS/main.css">
+    <link rel="icon" href="IMAGES/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <link rel="preload" as="image" href="IMAGES/courier-delivery-service-1.jpeg">
+    <div class="menu">
+        <img src="IMAGES/icons8-hamburger-menu-50.png" alt="menu">
+    </div>
+    <div class="container">
+        <header class="header-wrapper">
+            <nav>
+                <ul class="sidebar">
+                    <li onclick="hideSidebar()"><img src="IMAGES/close_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt=""></li>
+                    <img src="IMAGES/logo2.png" alt="logo" class="logo">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="ship.html">Ship</a></li>
+                    <li><a href="locations.html">Locations</a></li>
+                    <li><a href="customer-service.html">Customer Service</a></li>
+                </ul>
+                <ul class="hide">
+                    <img src="IMAGES/logo2.png" alt="logo" class="logo">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="ship.html">Ship</a></li>
+                    <li><a href="locations.html">Locations</a></li>
+                    <li><a href="customer-service.html">Customer Service</a></li>
+                    <li onclick="showSidebar()"><img src="IMAGES/menu_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt=""></li>
+                </ul>
+            </nav>
+        </header>
+        <div class="message">
+            <h1>WELCOME TO SPEEDAF</h1>
+            <!--<img src="IMAGES/icons8-open-delivered-box-50.png" alt="open box">-->
+        </div>
+        <div class="form-wrapper">
+            <div class="user-form">
+                <div class="inputbox">
+                    <form action="track.php" method="GET">
+                        <div class="form-h2">
+                            <h2>Track your package</h2>
+                        </div>
+                        <!--<label for="tracking_number">Enter Tracking Number:</label> -->
+                        <input type="text" name="tracking_number" placeholder="Enter Tracking Number" id="tracking_number" required>
+                        <button type="submit">Track</button>
+                    </form>
+                </div>    
+            </div>
+        </div>
+    </div>
+   
+</body>
+<footer>
+    <div class="footer-box1">
+        <h2 class="footer-h2-box1">2025 SPEEDAF Logistics</h2>
+    </div>
+    <div class="footer-container">
+        <div class="footer-box">
+            <h2 class="footer-h2">Company</h2>
+            <ul class="footer-ul">
+                <li class="footer-li"><a class="footer-a" href="https://wa.me/15793311316?text=Hello%20I%20need%20Help">Service Portfolio</a></li>
+                <li class="footer-li"><a class="footer-a" href="customer-service.html">About us</a></li>
+                <li class="footer-li"><a class="footer-a" href="">Terms and Conditions</a></li>
+                <li class="footer-li"><a class="footer-a" href="">Privacy policy</a></li>
+            </ul>
+        </div>
+        <div class="footer-box">
+            <h2 class="footer-h2">Other Services</h2>
+            <ul class="footer-ul">
+                <li class="footer-li"><a class="footer-a" href="mailto:levibohdan@gmail.com">Get a quote</a></li>
+                <li class="footer-li"><a class="footer-a" href="mailto:levibohdan@gmail.com">Schedule a Pickup</a></li>
+                <li class="footer-li"><a class="footer-a" href="mailto:levibohdan@gmail.com">Global Shipping</a></li>
+                <li class="footer-li"><a class="footer-a" href="mailto:levibohdan@gmail.com">Report Issue</a></li>
+            </ul>
+        </div>
+    </div>
+</footer>
+<script src="main.js"></script>
+<script src="tracking.js"></script>
+</html>

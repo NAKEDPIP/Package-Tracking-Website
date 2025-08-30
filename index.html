@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPEEDAF-TO THE WORLD</title>
+    <link rel="stylesheet" href="CSS/reset.css">
+    <link rel="stylesheet" href="CSS/main.css">
+    <link rel="icon" href="IMAGES/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <link rel="preload" as="image" href="IMAGES/courier-delivery-service-1.jpeg">
+    <div class="menu">
+        <img src="IMAGES/icons8-hamburger-menu-50.png" alt="menu">
+    </div>
+    <div class="container">
+        <header class="header-wrapper">
+            <nav>
+                <ul class="sidebar">
+                    <li onclick="hideSidebar()"><img src="IMAGES/close_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt=""></li>
+                    <img src="IMAGES/logo2.png" alt="logo" class="logo">
+                    <li><a href="track.html">Track</a></li>
+                    <li><a href="ship.html">Ship</a></li>
+                    <li><a href="locations.html">Locations</a></li>
+                    <li><a href="customer-service.html">Customer Service</a></li>
+                </ul>
+                <ul class="hide">
+                    <img src="IMAGES/logo2.png" alt="logo" class="logo">
+                    <li><a href="track.html">Track</a></li>
+                    <li><a href="ship.html">Ship</a></li>
+                    <li><a href="locations.html">Locations</a></li>
+                    <li><a href="customer-service.html">Customer Service</a></li>
+                    <li onclick="showSidebar()"><img src="IMAGES/menu_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt=""></li>
+                </ul>
+            </nav>
+        </header>
+        <div class="message">
+            <h1>WELCOME TO SPEEDAF</h1>
+            <!--<img src="IMAGES/icons8-open-delivered-box-50.png" alt="open box">-->
+        </div>
+        <div class="form-wrapper">
+            <div class="user-form">
+                <div class="inputbox">
+                    <form action="track.php" method="GET">
+                        <div class="form-h2">
+                            <h2>Track your package</h2>
+                        </div>
+                        <!--<label for="tracking_number">Enter Tracking Number:</label> -->
+                        <input type="text" name="tracking_number" placeholder="Enter Tracking Number" id="tracking_number" required>
+                        <button type="submit">Track</button>
+                    </form>
+                </div>    
+            </div>
+        </div>
+    </div>
+    <main class="main">
+        <div class="intro">
+                <h2>Seamless delivery services</h2>
+            </div>
+        <div class="box-wrapper">
+            <a href="mailto:levibohdan@gmail.com">
+                <div class="box1">
+                    <img src="IMAGES/icons8-open-delivered-box-50.png" alt="box" class="box-image"><br>
+                    <h3>Ship Now</h3><br>
+                    <p>Request Pickup, Delivery or Express Drop-Off</p>
+                </div>
+            </a>
+            <a href="mailto:levibohdan@gmail.com">
+                <div class="box2">
+                    <img src="IMAGES/icons8-airplane-48.png" alt="flight" class="box-image"><br>
+                    <h3>Global Shipping</h3><br>
+                    <p>Ship from the UK, USA,Canada or Anywhere in Africa <br>and Export to over 300 locations worldwide</p>
+                </div>
+            </a>
+            <a href="mailto:levibohdan@gmail.com">
+                <div class="box3">
+                    <img src="IMAGES/icons8-book-48.png" alt="note" class="box-image"><br>
+                    <h3>Get a Quick Quote</h3><br>
+                     <p>Calculate the cost estimate for local <br>and international shipments</p>
+                </div>
+            </a>
+            <a href="mailto:levibohdan@gmail.com">
+                <div class="box4">
+                    <img src="IMAGES/icons8-email-50.png" alt="email" class="box-image"><br>
+                    <h3>Fast Email Response</h3><br>
+                    <p>Our Emails are active 24/7 <br>7 Days a week</p>
+                </div>
+            </a>
+        </div>
+    </main>
+    <section>
+        <div class="description1">
+            <h2 class="h21">We take the</h2>
+            <h2 class="h22">burden of logistics off you</h2>
+        </div>
+        <div class="section-container">
+            <div class="description">
+                <h3 class="des-h3">Latest Technology</h3>
+                <p class="p1">
+                    Technology and its application are fundamental at SPEEDAF.
+                    We understand the role of technology in providing an exceptional 
+                    customer experience. For this reason, our processes, 
+                    products and services are built around modern technology 
+                    to help us deliver your shipments cheaper, safely and at the speed of light.
+                </p>
+            </div>
+            <div class="description">
+                <h3 class="des-h3">Social Commerce</h3>
+                <p class="p1">
+                    Pivotal to successful social commerce transactions is the 
+                    ability for the end user to receive items where and when needed. 
+                    With an unmatched route network spanning urban and rural communities,
+                    GIGL is the solution to efficient last-mile delivery. As a merchant,
+                    you only have to think about selling your products while SPEEDAF delivers
+                    to your customers worldwide.
+            </p>
+            </div>
+            <div class="description">
+                <h3 class="des-h3">Guaranteed Delivery</h3>
+                <p class="p1">
+                    We are conscious of the relationship between time and money and utilize 
+                    our resources optimally to meet your delivery needs. Our service commitment 
+                    to you is seamless delivery. We efficiently handle deliveries for large corporations
+                    while also providing innovative solutions tailored to support small businesses.
+                </p>
+            </div>
+        </div>
+    </section>
+</body>
+<footer>
+    <div class="footer-box1">
+        <h2 class="footer-h2-box1">2025 SPEEDAF Logistics</h2>
+    </div>
+    <div class="footer-container">
+        <div class="footer-box">
+            <h2 class="footer-h2">Company</h2>
+            <ul class="footer-ul">
+                <li class="footer-li"><a class="footer-a" href="https://wa.me/15793311316?text=Hello%20I%20need%20Help">Service Portfolio</a></li>
+                <li class="footer-li"><a class="footer-a" href="customer-service.html">About us</a></li>
+                <li class="footer-li"><a class="footer-a" href="">Terms and Conditions</a></li>
+                <li class="footer-li"><a class="footer-a" href="">Privacy policy</a></li>
+            </ul>
+        </div>
+        <div class="footer-box">
+            <h2 class="footer-h2">Other Services</h2>
+            <ul class="footer-ul">
+                <li class="footer-li"><a class="footer-a" href="mailto:levibohdan@gmail.com">Get a quote</a></li>
+                <li class="footer-li"><a class="footer-a" href="mailto:levibohdan@gmail.com">Schedule a Pickup</a></li>
+                <li class="footer-li"><a class="footer-a" href="mailto:levibohdan@gmail.com">Global Shipping</a></li>
+                <li class="footer-li"><a class="footer-a" href="mailto:levibohdan@gmail.com">Report Issue</a></li>
+            </ul>
+        </div>
+    </div>
+</footer>
+<script src="main.js"></script>
+<script src="tracking.js"></script>
+</html>
